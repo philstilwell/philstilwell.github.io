@@ -1,2 +1,1 @@
-Sitemap: https://philstilwell.github.io/metaethics/sitemap.xml
-Sitemap: https://philstilwell.github.io/C0/sitemap.xml
+Sitemap: https://philstilwell.github.io/sitemap.xml
